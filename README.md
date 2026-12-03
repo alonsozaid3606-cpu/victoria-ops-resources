@@ -8,6 +8,10 @@ Before importing supplier data, check the header, identify the fields that make 
 | [Received file](samples/received.csv) | A renamed price header, a duplicate SKU and a blank price. |
 | [Corrected example](samples/corrected.csv) | A cleaned comparison case: one addition, one removal and one change. |
 
+### Try a broken supplier export
+
+Open the [received export](samples/received.csv). The destination expects `price`, but the file uses `supplier_price`. SKU `B20` appears twice, and one of its rows is missing a price. Compare it with the [corrected example](samples/corrected.csv) to see how those three issues are resolved in this fictional dataset. In a real import, check the source before deciding which duplicate row to keep.
+
 1. Decide which columns the destination expects and identify the key.
 2. Check both files separately. A missing value is different from a zero.
 3. Review differences before importing. A file passing your checks does not guarantee the destination will accept it.
