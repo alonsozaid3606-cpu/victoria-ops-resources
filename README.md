@@ -18,6 +18,12 @@ Open the [received export](samples/received.csv). The destination expects `price
 
 Use the [free browser check and field guide](https://vat-csv-import-guide.frozengem1.chatgpt.site/#quick-check) to try the example without uploading the data. For recurring exports, the [CSV Import Audit Kit page](https://vat-csv-import-guide.frozengem1.chatgpt.site/csv-import-audit.html?from=github) explains the local Python tool and its Gumroad purchase option.
 
+### Automate a recurring task without replacing your tools
+
+Victoria Ops Tools also takes on small, fixed-scope automation projects. Examples: clean a supplier export for import, compare deliveries against purchase orders, or turn a recurring CSV export into an exceptions report. Tell us what you copy or compare by hand, what goes in, and what you need out. We start with one workflow and agree on the deliverable and price before any paid work.
+
+[Describe the workflow](https://github.com/alonsozaid3606-cpu/victoria-ops-resources/issues/new?template=custom-csv-pilot.md). This form is public: use fictional rows only. Do not include real files, customer names, credentials or other sensitive data.
+
 ### Other import workflows
 
 - [Supplier CSV import checklist](guides/supplier-csv-import-checklist.md) for catalogues, price lists and reusable checks.
