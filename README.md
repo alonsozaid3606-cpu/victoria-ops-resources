@@ -22,7 +22,7 @@ Use the [free browser check and field guide](https://vat-csv-import-guide.frozen
 
 Victoria Ops Tools also takes on small, fixed-scope automation projects. Examples: clean a supplier export for import, compare deliveries against purchase orders, or turn a recurring CSV export into an exceptions report. Tell us what you copy or compare by hand, what goes in, and what you need out. We start with one workflow and agree on the deliverable and price before any paid work.
 
-[Describe the workflow](https://github.com/alonsozaid3606-cpu/victoria-ops-resources/issues/new?template=custom-csv-pilot.md). This form is public: use fictional rows only. Do not include real files, customer names, credentials or other sensitive data.
+[Describe the workflow](https://github.com/alonsozaid3606-cpu/victoria-ops-resources/issues/new?template=workflow-automation.md). This form is public: use fictional rows only. Do not include real files, customer names, credentials or other sensitive data.
 
 ### Other import workflows
 
