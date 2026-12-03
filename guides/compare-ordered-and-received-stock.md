@@ -4,7 +4,7 @@ Use a purchase-order export and a receipt export to find discrepancies before a 
 
 ## A three-line test
 
-The order and receipts could look like this:
+Download the fictional [purchase order](../samples/receiving/purchase-order.csv) and [receipts](../samples/receiving/receipts.csv), or use the same rows inline:
 
 ```csv
 po_line,sku,location,ordered_units
