@@ -1,0 +1,4 @@
+po_line,sku,location,receipt_id,received_units
+PO-A-1,WIDGET-01,WH-A,RC-01,7
+PO-A-1,WIDGET-01,WH-A,RC-02,5
+PO-A-2,WIDGET-02,WH-A,RC-03,6
