@@ -26,6 +26,8 @@ Test in a sandbox or use the destination's preview if available. Spot-check a fe
 
 Try the [free browser check with the fictional samples](https://vat-csv-import-guide.frozengem1.chatgpt.site/#quick-check). For recurring exports, [read about the local Python CSV Import Audit Kit](https://vat-csv-import-guide.frozengem1.chatgpt.site/csv-import-audit.html?from=github-checklist). The kit checks structure and compares exports; it does not clean or import data for you.
 
+[View the paid CSV Import Audit Kit on Gumroad](https://alejandro1761.gumroad.com/l/bkxrz?referrer=https%3A%2F%2Fgithub.com) if you want to check its requirements, price and contents before purchasing.
+
 ## Need a check for your own supplier format?
 
 [Describe the workflow for a custom CSV preflight check](https://github.com/alonsozaid3606-cpu/victoria-ops-resources/issues/new?template=custom-csv-pilot.md). This is a public request, not an order. Use only invented examples; never attach supplier files, customer data or credentials.
