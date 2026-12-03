@@ -18,4 +18,9 @@ Open the [received export](samples/received.csv). The destination expects `price
 
 Use the [free browser check and field guide](https://vat-csv-import-guide.frozengem1.chatgpt.site/#quick-check) to try the example without uploading the data. For recurring exports, the [CSV Import Audit Kit page](https://vat-csv-import-guide.frozengem1.chatgpt.site/csv-import-audit.html?from=github) explains the local Python tool and its Gumroad purchase option.
 
+### Other import workflows
+
+- [Supplier CSV import checklist](guides/supplier-csv-import-checklist.md) for catalogues, price lists and reusable checks.
+- [Compare ordered and received stock](guides/compare-ordered-and-received-stock.md) for warehouse, wholesale and purchasing teams.
+
 Victoria Ops Tools is a project of Victoria Advanced Technologies. All sample records in this repository are invented.
