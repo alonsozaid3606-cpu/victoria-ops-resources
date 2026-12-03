@@ -25,3 +25,7 @@ Use this checklist before importing a supplier price list into a store, an ERP, 
 Test in a sandbox or use the destination's preview if available. Spot-check a few records after a test import and keep a copy of the input and the accepted mapping. A preflight check does not guarantee that the destination will accept the file.
 
 Try the [free browser check with the fictional samples](https://vat-csv-import-guide.frozengem1.chatgpt.site/#quick-check). For recurring exports, [read about the local Python CSV Import Audit Kit](https://vat-csv-import-guide.frozengem1.chatgpt.site/csv-import-audit.html?from=github-checklist). The kit checks structure and compares exports; it does not clean or import data for you.
+
+## Need a check for your own supplier format?
+
+[Describe the workflow for a custom CSV preflight check](https://github.com/alonsozaid3606-cpu/victoria-ops-resources/issues/new?template=custom-csv-pilot.md). This is a public request, not an order. Use only invented examples; never attach supplier files, customer data or credentials.
