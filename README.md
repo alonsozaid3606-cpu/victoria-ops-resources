@@ -26,6 +26,8 @@ Victoria Ops Tools also takes on small, fixed-scope automation projects. Example
 
 ### Other import workflows
 
+- [CSV-productfeed controleren (NL)](guides/productfeed-controleren-nl.md) for Belgian wholesalers and retailers.
+
 - [Supplier CSV import checklist](guides/supplier-csv-import-checklist.md) for catalogues, price lists and reusable checks.
 - [Compare ordered and received stock](guides/compare-ordered-and-received-stock.md) for warehouse, wholesale and purchasing teams.
 
