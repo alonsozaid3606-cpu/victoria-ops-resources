@@ -1,0 +1,4 @@
+po_line,sku,location,ordered_units
+PO-A-1,WIDGET-01,WH-A,12
+PO-A-2,WIDGET-02,WH-A,8
+PO-A-3,WIDGET-03,WH-B,5
