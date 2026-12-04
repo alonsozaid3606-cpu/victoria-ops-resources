@@ -33,6 +33,8 @@
 | Quote requests | Request Q-01 contains material and quantity but no thickness or file version. | List two missing fields for the estimator to request. No quote generated. |
 | Document hand-off | Request D-01 has the form but lacks a receipt category required in this fictional workflow. | One missing category for staff to review. No customer message sent. |
 
+[See a complete spreadsheet example](spreadsheet-cleanup-example.md), with six fictional rows and a separate list of exceptions.
+
 For a pilot, your team defines the rules. Start by counting the avoidable corrections or extra round trips in a small set of examples; do not assume a time saving before you measure it.
 
 ### Show us the step you want to improve
