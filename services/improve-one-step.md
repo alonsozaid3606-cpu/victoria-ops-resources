@@ -25,6 +25,16 @@
 
 **Migliora un passaggio senza cambiare gli strumenti che usi già.** Proviamo da remoto una sola attività: individuare righe duplicate o incomplete, controllare un CSV prima dell'importazione, segnalare allegati mancanti o ricavare bozze da una trascrizione approvata. Consegniamo un esempio funzionante con dati inventati e un elenco delle anomalie. Concordiamo in anticipo il risultato atteso e il preventivo. Non serve accedere ai tuoi account o ai dati dei clienti.
 
+### A sample result
+
+| Existing process | Fictional input | What goes back to the team |
+|---|---|---|
+| Weekly timesheets | Batch B-01 has two rows for week 48, one with blank sign-off status; no row for week 49. | Three flags: duplicate batch/week, blank sign-off and missing week. No row removed. |
+| Quote requests | Request Q-01 contains material and quantity but no thickness or file version. | List two missing fields for the estimator to request. No quote generated. |
+| Document hand-off | Request D-01 has the form but lacks a receipt category required in this fictional workflow. | One missing category for staff to review. No customer message sent. |
+
+For a pilot, your team defines the rules. Start by counting the avoidable corrections or extra round trips in a small set of examples; do not assume a time saving before you measure it.
+
 ### Show us the step you want to improve
 
 [Describe one recurring step](https://github.com/alonsozaid3606-cpu/victoria-ops-resources/issues/new?template=workflow-automation.md): what comes in, what the team checks, and what should come out. The form is public: **do not share real records, client names, contact details, account details or credentials**.
