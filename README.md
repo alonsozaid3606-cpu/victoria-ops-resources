@@ -28,6 +28,8 @@ Victoria Ops Tools also takes on small, fixed-scope automation projects. Example
 
 ### More small-business pilots
 
+- [Improve one step in the tools you already use (EN/NL/ES/IT)](services/improve-one-step.md): staffing, industry, logistics, admin and content.
+
 - [Start with an online workflow diagnostic](services/workflow-diagnostic.md) if you are not sure what to automate.
 
 - [Quote follow-up and content reuse](services/new-pilots.md) are two separate services you can ask about.
