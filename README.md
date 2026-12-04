@@ -40,6 +40,7 @@ Victoria Ops Tools also takes on small, fixed-scope automation projects. Example
 
 ### Other import workflows
 
+- [Try the free PrestaShop CSV check (EN)](https://vat-csv-import-guide.frozengem1.chatgpt.site/prestashop-csv-en?utm_source=github&utm_medium=repository&utm_campaign=catalog_preflight) or [prueba en español](https://vat-csv-import-guide.frozengem1.chatgpt.site/prestashop-csv?utm_source=github&utm_medium=repository&utm_campaign=catalog_preflight): fictional catalogue, four review flags, no upload.
 - [Revisar un CSV de catálogo para PrestaShop (ES)](guides/prestashop-csv-catalogo-es.md): invented stock rows and clearly scoped checks.
 
 - [CSV-bestelling controleren (NL)](guides/csv-bestelling-controleren-nl.md) with a free fictional purchase-order file.
