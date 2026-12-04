@@ -30,6 +30,8 @@ Victoria Ops Tools also takes on small, fixed-scope automation projects. Example
 
 ### Other import workflows
 
+- [CSV-bestelling controleren (NL)](guides/csv-bestelling-controleren-nl.md) with a free fictional purchase-order file.
+
 - [Validación previa de JSONL (ES)](guides/jsonl-validacion-previa.md) with a fictional example.
 
 - [CSV-productfeed controleren (NL)](guides/productfeed-controleren-nl.md) for Belgian wholesalers and retailers.
