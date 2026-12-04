@@ -35,6 +35,8 @@
 
 [See a complete spreadsheet example](spreadsheet-cleanup-example.md), with six fictional rows and a separate list of exceptions.
 
+[Voorbeeld voor uitzendkantoren (NL)](timesheet-check-example-nl.md): controleer een weekexport op ontbrekende regels, dubbele regels en ondertekeningsstatus.
+
 For a pilot, your team defines the rules. Start by counting the avoidable corrections or extra round trips in a small set of examples; do not assume a time saving before you measure it.
 
 ### Show us the step you want to improve
