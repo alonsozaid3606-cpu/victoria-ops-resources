@@ -26,6 +26,10 @@ Victoria Ops Tools also takes on small, fixed-scope automation projects. Example
 
 [Describe the workflow](https://github.com/alonsozaid3606-cpu/victoria-ops-resources/issues/new?template=workflow-automation.md). This form is public: use fictional rows only. Do not include real files, customer names, credentials or other sensitive data.
 
+### More small-business pilots
+
+- [Quote follow-up and content reuse](services/new-pilots.md) are two separate services you can ask about.
+
 ### Compare costs across sales channels
 
 - [Precio mínimo en un marketplace (ES)](guides/precio-minimo-marketplace.md): one fictional example and the Margen por Canal template.
